@@ -779,15 +779,20 @@ button{font-family:'Poppins',sans-serif;}
 .x-coll{margin:36px 24px 0;font-family:'Abril Fatface',serif;font-size:24px;color:#3a3d38;border-top:1px solid #d4cfc8;padding-top:22px;}
 .x-season{margin:22px 0 0;}
 .x-sh{margin:0 24px 14px;font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#a1765a;}
-.x-wall{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;padding:6px 24px 4px;align-items:start;}
-.x-piece{display:flex;flex-direction:column;align-items:stretch;gap:10px;border:none;background:none;padding:0;cursor:pointer;text-align:left;}
-.x-frame{display:block;background:#fff;border:5px solid #3a3d38;padding:9px;box-shadow:0 10px 18px -10px rgba(58,61,56,.55),0 2px 4px rgba(58,61,56,.12);}
-.x-frame img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#f1eee9;}
-.x-wall .x-piece:nth-child(3n+2) .x-frame img{aspect-ratio:1/1;}
-.x-wall .x-piece:nth-child(4n+3) .x-frame img{aspect-ratio:5/4;}
-.x-plac{display:block;background:#fff;border:1px solid #e3ded6;padding:8px 10px;align-self:flex-start;max-width:100%;}
-.x-pt{display:block;font-family:'Abril Fatface',serif;font-size:14px;line-height:1.25;color:#3a3d38;}
-.x-pm{display:block;font-family:'Poppins',sans-serif;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#8a8a84;margin-top:3px;}
+.x-wall{display:flex;flex-direction:column;gap:22px;padding:4px 18px 4px;}
+.x-piece{display:block;width:100%;border:none;background:none;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;}
+.x-page{display:block;position:relative;background:#fbf8f2;border:1px solid #e6e0d6;border-radius:3px;padding:26px 22px 22px;box-shadow:0 1px 0 #efe9df,0 8px 18px -14px rgba(58,61,56,.45);}
+.x-page::before{content:'';position:absolute;top:0;bottom:0;left:16px;width:1px;background:#efe3d6;}
+.x-photo{display:block;position:relative;width:86%;margin:0 auto;background:#fff;padding:8px 8px 10px;box-shadow:0 6px 12px -8px rgba(58,61,56,.5);transform:rotate(-1.2deg);}
+.x-wall .x-piece:nth-child(2n) .x-photo{transform:rotate(1.1deg);}
+.x-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#f1eee9;}
+.x-wall .x-piece:nth-child(3n+2) .x-photo img{aspect-ratio:1/1;}
+.x-tape{position:absolute;top:-11px;left:50%;width:78px;height:22px;margin-left:-39px;background:var(--accent-light);opacity:.55;transform:rotate(-3deg);}
+.x-wall .x-piece:nth-child(2n) .x-tape{transform:rotate(4deg);}
+.x-date{display:block;margin-top:20px;font-family:'Poppins',sans-serif;font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
+.x-pt{display:block;margin-top:6px;font-family:'Abril Fatface',serif;font-size:21px;line-height:1.2;color:#3a3d38;}
+.x-feel{display:block;margin-top:10px;font-family:'Poppins',sans-serif;font-weight:300;font-style:italic;font-size:16px;line-height:1.6;color:#3a3d38;}
+.x-pm{display:block;font-family:'Poppins',sans-serif;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a8a84;margin-top:12px;}
 .x-foot{margin:30px 0 0;padding:0 0 10px;}
 .x-foot .cp-btn{margin:10px 24px 0;}
 .x-private{margin:14px 24px 0;font-family:'Poppins',sans-serif;font-weight:300;font-size:12.5px;line-height:1.6;color:#8a8a84;}
@@ -806,14 +811,15 @@ button{font-family:'Poppins',sans-serif;}
 .x-view.open{display:block;}
 .xv-box{max-width:520px;margin:0 auto;display:flex;flex-direction:column;align-items:center;}
 .xv-close{position:fixed;top:14px;right:16px;width:44px;height:44px;border-radius:50%;border:none;background:#3a3d38;color:#f6f4f0;font-size:24px;line-height:1;cursor:pointer;}
-.xv-frame{background:#fff;border:7px solid #3a3d38;padding:16px;box-shadow:0 22px 40px -18px rgba(58,61,56,.6);max-width:100%;}
+.xv-frame{position:relative;background:#fff;padding:10px 10px 14px;box-shadow:0 14px 28px -16px rgba(58,61,56,.6);max-width:100%;transform:rotate(-1deg);}
+.xv-frame::before{content:'';position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:var(--accent-light);opacity:.55;transform:rotate(-3deg);}
 .xv-frame img{display:block;max-width:100%;max-height:58vh;}
-.xv-plac{align-self:stretch;background:#fff;border:1px solid #e3ded6;margin-top:28px;padding:16px 18px;}
+.xv-plac{align-self:stretch;background:#fbf8f2;border:1px solid #e6e0d6;border-radius:3px;margin-top:28px;padding:18px 20px;}
 .xv-t{font-family:'Abril Fatface',serif;font-size:22px;line-height:1.2;color:#3a3d38;}
 .xv-a{font-family:'Poppins',sans-serif;font-size:14px;color:#3a3d38;margin-top:6px;}
 .xv-m{font-family:'Poppins',sans-serif;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a8a84;margin-top:4px;}
 .xv-wl{font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#a1765a;margin-top:16px;padding-top:14px;border-top:1px solid #ece7e0;}
-.xv-w{font-family:'Poppins',sans-serif;font-weight:300;font-style:italic;font-size:15px;line-height:1.65;color:#3a3d38;margin-top:6px;}
+.xv-w{font-family:'Poppins',sans-serif;font-weight:300;font-style:italic;font-size:17px;line-height:1.65;color:#3a3d38;margin-top:6px;}
 .xv-edit{margin-top:18px;}
 @media print{
   #print-area .pr-piece{page-break-before:always;break-before:page;page-break-inside:avoid;break-inside:avoid;display:flex;flex-direction:column;align-items:center;padding-top:4mm;}
@@ -1796,7 +1802,7 @@ function recsFor(key, kind){ return S.recs.filter(function(r){ return r.month_ke
    ════════════════════════════════════════════════════════════ */
 window.addEventListener('load', boot);
 /* After an update, phones that kept the old copy load the new one on their next open. */
-var APP_VERSION = '12.3';
+var APP_VERSION = '12.4';
 function checkForUpdate(){
   try {
     fetch(location.pathname + '?fresh=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : ''; }).then(function(t){
@@ -2632,9 +2638,9 @@ function galleryWalls(w, f, mine){
   var collShown = false;
   order.forEach(function(k){
     var g = seasons[k];
-    if (k !== cur.key && !collShown) { w.appendChild(el('div', 'x-coll', 'The Collection')); collShown = true; }
+    if (k !== cur.key && !collShown) { w.appendChild(el('div', 'x-coll', 'Earlier pages')); collShown = true; }
     var sec = el('section', 'x-season');
-    sec.appendChild(el('div', 'x-sh', (k === cur.key ? 'Now showing · ' : '') + g.s.label));
+    sec.appendChild(el('div', 'x-sh', (k === cur.key ? 'This season · ' : '') + g.s.label));
     var wall = el('div', 'x-wall');
     g.list.forEach(function(p){ wall.appendChild(frameCard(p, f)); });
     sec.appendChild(wall); w.appendChild(sec);
@@ -2690,7 +2696,7 @@ function renderCfAll(w){
     order.sort().reverse();
     order.forEach(function(k){
       var g = seasons[k], sec = el('section', 'x-season');
-      sec.appendChild(el('div', 'x-sh', (k === cur.key ? 'Now · ' : '') + g.s.label));
+      sec.appendChild(el('div', 'x-sh', (k === cur.key ? 'This season · ' : '') + g.s.label));
       var wall = el('div', 'x-wall');
       g.list.forEach(function(p){ var o = ownerOf(p); if (o) wall.appendChild(frameCard(p, o)); });
       sec.appendChild(wall); w.appendChild(sec);
@@ -2730,12 +2736,16 @@ function exhibitWelcome(){
 }
 function frameCard(p, f){
   var c = el('button', 'x-piece'); c.type = 'button'; c.setAttribute('aria-label', (p.title || 'Untitled') + ', open');
-  var fr = el('span', 'x-frame'), im = el('img'); im.alt = p.title || 'A piece of art'; im.loading = 'lazy'; fr.appendChild(im); c.appendChild(fr);
+  var pg = el('span', 'x-page');
+  var ph = el('span', 'x-photo'); ph.appendChild(el('span', 'x-tape'));
+  var im = el('img'); im.alt = p.title || 'A creative moment'; im.loading = 'lazy'; ph.appendChild(im); pg.appendChild(ph);
   photoSrc(p.photo_path).then(function(u){ if (u) im.src = u; });
-  var pl = el('span', 'x-plac');
-  pl.appendChild(el('span', 'x-pt', p.title || 'Untitled'));
-  pl.appendChild(el('span', 'x-pm', [X.artist === 'all' && f.relation !== 'self' ? f.name : null, p.medium, fmtDay(p.made_on, {month:'short', year:'numeric'})].filter(Boolean).join(' · ')));
-  c.appendChild(pl);
+  var who = f.relation === 'self' ? 'Made by me' : 'Made by ' + f.name;
+  pg.appendChild(el('span', 'x-date', fmtDay(p.made_on, {month:'long', day:'numeric'}) + ' · ' + who));
+  pg.appendChild(el('span', 'x-pt', p.title || 'Untitled'));
+  if (p.words) pg.appendChild(el('span', 'x-feel', '“' + p.words + '”'));
+  if (p.medium) pg.appendChild(el('span', 'x-pm', p.medium));
+  c.appendChild(pg);
   c.onclick = function(){ openPiece(p, f); };
   return c;
 }
