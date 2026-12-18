@@ -72,15 +72,15 @@ button{font-family:'Poppins',sans-serif;}
 .ob-skip{display:block;width:100%;text-align:center;font-size:10px;color:rgba(255,255,255,.4);margin-top:13px;cursor:pointer;letter-spacing:.12em;text-transform:uppercase;background:none;border:none;padding:8px;}
 
 /* ARRIVAL */
-#arrival-screen{position:fixed;inset:0;z-index:200;background:var(--dark);display:none;flex-direction:column;align-items:center;justify-content:center;padding:48px 32px;cursor:pointer;transition:opacity .75s ease,transform .75s ease;}
+#arrival-screen{position:fixed;inset:0;z-index:200;background:var(--hero-bg,var(--dark));color:var(--hero-fg,#fff);display:none;flex-direction:column;align-items:center;justify-content:center;padding:48px 32px;cursor:pointer;transition:opacity .75s ease,transform .75s ease;}
 #arrival-screen.leaving{opacity:0;transform:scale(1.02);pointer-events:none;}
-.arr-eye{font-size:9px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:48px;animation:fadeUp 1s ease .2s both;}
+.arr-eye{font-size:9px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:inherit;opacity:.85;margin-bottom:48px;animation:fadeUp 1s ease .2s both;}
 .arr-wrap{max-width:320px;text-align:center;margin-bottom:56px;animation:fadeUp 1s ease .5s both;}
-.arr-quote{font-style:italic;font-size:clamp(19px,5vw,25px);color:rgba(255,255,255,.9);line-height:1.6;margin-bottom:22px;}
-.arr-rule{width:34px;height:1px;background:var(--accent);margin:0 auto;opacity:.8;}
+.arr-quote{font-style:italic;font-size:clamp(19px,5vw,25px);color:inherit;line-height:1.6;margin-bottom:22px;}
+.arr-rule{width:34px;height:1.5px;background:currentColor;margin:0 auto;opacity:.8;}
 .arr-cta{display:flex;flex-direction:column;align-items:center;gap:8px;animation:fadeUp 1s ease .9s both;}
-.arr-cta-text{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.4);}
-.arr-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:breathe 2.5s ease-in-out 1.5s infinite;}
+.arr-cta-text{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:inherit;opacity:.8;}
+.arr-dot{width:6px;height:6px;border-radius:50%;background:currentColor;animation:breathe 2.5s ease-in-out 1.5s infinite;}
 
 /* APP SHELL */
 #app{display:none;flex-direction:column;height:100vh;height:100dvh;background:var(--cream);max-width:480px;margin:0 auto;overflow:hidden;position:relative;}
@@ -1794,6 +1794,18 @@ function recsFor(key, kind){ return S.recs.filter(function(r){ return r.month_ke
    BOOT + SIGN IN
    ════════════════════════════════════════════════════════════ */
 window.addEventListener('load', boot);
+/* After an update, phones that kept the old copy load the new one on their next open. */
+var APP_VERSION = '12.2';
+function checkForUpdate(){
+  try {
+    fetch(location.pathname + '?fresh=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : ''; }).then(function(t){
+      var m = /var APP_VERSION = '([^']+)'/.exec(t || '');
+      if (m && m[1] !== APP_VERSION && sessionStorage.getItem('ff_updated') !== m[1]) { sessionStorage.setItem('ff_updated', m[1]); location.reload(); }
+    }).catch(function(){});
+  } catch(e) {}
+}
+window.addEventListener('load', checkForUpdate);
+document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'visible') checkForUpdate(); });
 async function boot(){
   if (!window.API_OVERRIDE && !window.supabase) { hideSplash(); showLogin(); $('a-err').textContent = 'Couldn’t load the app. Check your connection and refresh.'; return; }
   try { api.init(); S.session = await api.session(); } catch(e) { S.session = null; }
