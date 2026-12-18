@@ -403,14 +403,14 @@ button{font-family:'Poppins',sans-serif;}
 .text-link{margin:6px 24px 0;width:calc(100% - 48px);min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:none;border:none;border-top:1px solid var(--border);padding:0;cursor:pointer;font-family:'Poppins',sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--dark);text-align:left;}
 
 /* HOME */
-.h-hero{position:relative;overflow:hidden;background:var(--cream);color:var(--dark);padding:24px 24px 6px;}
+.h-hero{position:relative;overflow:hidden;background:var(--hero-bg);color:var(--hero-fg);padding:24px 24px 28px;}
 .h-hero>*{position:relative;}
-.h-day{font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
-.h-month{margin-top:26px;font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);}
-.h-rule{width:44px;height:1.5px;background:var(--accent);margin-top:16px;}
+.h-day{font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--hero-fg);opacity:.86;}
+.h-month{margin-top:26px;font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--hero-fg);}
+.h-rule{width:44px;height:1.5px;background:var(--hero-fg);opacity:.8;margin-top:16px;}
 .h-name{margin:8px 0 0;font-family:'Abril Fatface',serif;font-weight:400;font-size:36px;line-height:1.08;}
-.h-quote{margin:18px 0 0;font-size:15px;font-style:italic;line-height:1.65;color:var(--mid);max-width:320px;}
-.h-share{margin-top:12px;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:40px;border:1px solid var(--border);background:transparent;color:var(--dark);font-family:'Poppins',sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;}
+.h-quote{margin:18px 0 0;font-size:15px;font-style:italic;line-height:1.65;color:var(--hero-fg);max-width:320px;}
+.h-share{margin-top:12px;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:40px;border:1px solid var(--hero-fg);background:transparent;color:var(--hero-fg);font-family:'Poppins',sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;}
 .h-ask{margin:30px 0 0;font-family:'Abril Fatface',serif;font-weight:400;font-size:20px;color:var(--dark);}
 .h-taps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px;}
 .h-taps .tap-btn{height:46px;padding:0 8px;border-radius:40px;border:1px solid var(--border);background:transparent;font-family:'Poppins',sans-serif;font-size:12px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:var(--dark);}
@@ -432,6 +432,13 @@ button{font-family:'Poppins',sans-serif;}
 .wk-grid>div{display:flex;flex-direction:column;gap:4px;min-width:0;}
 .wk-k2{font-size:9px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
 .wk-v{font-size:13px;line-height:1.5;color:var(--dark);}
+.wk-me{margin-top:16px;padding:14px 0 14px;border-top:1px solid var(--border);}
+.wk-ta{display:block;width:100%;box-sizing:border-box;margin-top:8px;border:none;border-bottom:1px solid #c9c4bc;background:transparent;padding:8px 0;font-family:'Poppins',sans-serif;font-weight:300;font-style:italic;font-size:15px;line-height:1.55;color:var(--dark);resize:none;}
+.wk-ta:focus{outline:none;border-bottom-color:var(--accent-ink);}
+.wk-save{margin-top:12px;min-height:44px;padding:0 22px;}
+.wk-mine{margin:8px 0 0;font-size:16px;font-style:italic;line-height:1.55;color:var(--dark);}
+.wk-edit{margin-top:4px;min-height:40px;padding:0;border:none;background:none;font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:var(--accent-ink);cursor:pointer;}
+.wk-msg{font-size:12px;color:var(--muted);margin-top:6px;}
 .wk-go{margin-top:6px;width:100%;min-height:46px;display:flex;align-items:center;background:none;border:none;padding:0;font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:var(--accent-ink);text-align:left;cursor:pointer;}
 
 .sug{position:relative;overflow:hidden;margin:0 24px;padding:22px 20px 10px;border-radius:4px;background:var(--wt);color:var(--dark);}
@@ -445,14 +452,14 @@ button{font-family:'Poppins',sans-serif;}
 .sug-links button{min-height:44px;background:none;border:none;padding:0;font-family:'Poppins',sans-serif;font-size:14px;font-weight:500;color:var(--dark);cursor:pointer;}
 .sug-done{margin:0 24px;font-size:14px;font-style:italic;color:var(--mid);}
 
-.issue{position:relative;overflow:hidden;display:block;width:calc(100% - 48px);margin:30px 24px 0;padding:24px 20px 22px;border:none;border-radius:4px 4px 0 0;background:var(--accent-deep);color:#fff;text-align:left;cursor:pointer;font-family:'Poppins',sans-serif;}
+.issue{position:relative;overflow:hidden;display:block;width:calc(100% - 48px);margin:30px 24px 0;padding:24px 20px 22px;border:1px solid var(--border);border-bottom:none;border-radius:4px 4px 0 0;background:#fbfaf7;color:var(--dark);text-align:left;cursor:pointer;font-family:'Poppins',sans-serif;}
 .issue>span{position:relative;display:block;}
-.issue .issue-wm{position:absolute;right:-10px;bottom:-26px;font-family:'Abril Fatface',serif;font-size:80px;opacity:.1;white-space:nowrap;pointer-events:none;}
-.issue-top{display:flex !important;justify-content:space-between;gap:10px;font-size:11px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;}
+.issue .issue-wm{position:absolute;right:-10px;bottom:-26px;font-family:'Abril Fatface',serif;font-size:80px;opacity:.1;color:var(--accent);white-space:nowrap;pointer-events:none;}
+.issue-top{display:flex !important;justify-content:space-between;gap:10px;font-size:11px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);}
 .issue-title{margin-top:10px;font-family:'Abril Fatface',serif;font-size:34px;line-height:1.05;}
-.issue-rule{width:36px;height:1.5px;background:#fff;margin-top:14px;}
-.issue-int{margin-top:8px;font-size:14px;font-weight:300;font-style:italic;line-height:1.55;}
-.toc{margin:0 24px;padding:6px 20px 4px;background:#fbfaf7;border:1px solid var(--border);border-top:none;border-radius:0 0 4px 4px;}
+.issue-rule{width:36px;height:1.5px;background:var(--accent);margin-top:14px;}
+.issue-int{margin-top:8px;font-size:14px;font-weight:300;font-style:italic;line-height:1.55;color:var(--mid);}
+.toc{margin:0 24px;padding:6px 20px 4px;background:#fbfaf7;border:1px solid var(--border);border-top:1px solid var(--border-light);border-radius:0 0 4px 4px;}
 .toc-h{margin:12px 0 2px;font-size:11px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
 .toc-row{width:100%;min-height:58px;display:flex;align-items:center;gap:14px;padding:8px 0;border:none;border-bottom:1px solid var(--border-light);background:none;text-align:left;cursor:pointer;font-family:'Poppins',sans-serif;color:var(--dark);}
 .toc-row:last-child{border-bottom:none;}
@@ -1076,23 +1083,6 @@ a.sh-t:hover{text-decoration:underline;}
           Share today's words
         </button>
 
-        <div id="ci-ask">
-          <h2 class="h-ask">How are you arriving today?</h2>
-          <div class="h-taps" id="checkin-taps">
-            <button class="tap-btn">Grounded</button>
-            <button class="tap-btn">Scattered</button>
-            <button class="tap-btn">Tender</button>
-            <button class="tap-btn">In between</button>
-          </div>
-          <div class="h-private">Only you see this.</div>
-        </div>
-        <div id="ci-done" style="display:none">
-          <div class="h-chosen">
-            <div class="h-chip" id="ci-chip"></div>
-            <button class="h-change" onclick="checkinChange()">Change</button>
-          </div>
-          <p class="h-reply" id="checkin-thanks"></p>
-        </div>
       </section>
 
       <section class="wk" id="wk" style="display:none" aria-labelledby="wk-title">
@@ -1106,7 +1096,12 @@ a.sh-t:hover{text-decoration:underline;}
             <div><span class="wk-k2">Notice</span><span class="wk-v" id="wk-notice"></span></div>
             <div><span class="wk-k2">At the table</span><span class="wk-v" id="wk-table"></span></div>
           </div>
-          <button class="wk-go" id="wk-go">My intention for this week →</button>
+          <div class="wk-me">
+            <label class="wk-k2" for="wk-in" id="wk-ask">My intention for this week is…</label>
+            <div id="wk-show" style="display:none"><p class="wk-mine" id="wk-mine"></p><button class="wk-edit" id="wk-edit" type="button">Change</button></div>
+            <div id="wk-form"><textarea class="wk-ta" id="wk-in" rows="2" maxlength="240"></textarea><button class="pill-btn dark wk-save" id="wk-save" type="button">Keep it</button></div>
+            <div class="wk-msg" id="wk-msg" role="status"></div>
+          </div>
         </div>
       </section>
 
@@ -1563,11 +1558,38 @@ function currentWeek(d){
   var a = new Date(2027, 0, 4 + 7 * (n - 1)), b = new Date(2027, 0, 10 + 7 * (n - 1));
   return {n: n, a: a, b: b, w: WEEKS[n - 1]};
 }
+async function weekIntention(key, ask, day){
+  $('wk-ask').textContent = ask;
+  var show = $('wk-show'), form = $('wk-form'), ta = $('wk-in'), msg = $('wk-msg'), save = $('wk-save');
+  msg.textContent = '';
+  var entry = null;
+  function paint(){
+    if (entry && entry.body) { $('wk-mine').textContent = entry.body; show.style.display = 'block'; form.style.display = 'none'; }
+    else { show.style.display = 'none'; form.style.display = 'block'; }
+  }
+  try { var all = await api.journal(); entry = (all || []).filter(function(e){ return e.prompt === key; })[0] || null; } catch(e) {}
+  paint();
+  $('wk-edit').onclick = function(){ ta.value = entry ? entry.body : ''; show.style.display = 'none'; form.style.display = 'block'; ta.focus(); };
+  save.onclick = async function(){
+    var body = ta.value.trim(); if (!body) { ta.focus(); return; }
+    save.disabled = true; msg.textContent = 'Keeping it…';
+    try {
+      if (entry) { await api.updateEntry(entry.id, {body: body, updated_at: new Date().toISOString()}); entry.body = body; }
+      else {
+        var row = {entry_date: day, kind: 'reflection', prompt: key, body: body, photo_path: null};
+        row.id = window.crypto && crypto.randomUUID ? crypto.randomUUID() : String(Date.now());
+        await api.addEntry(row); entry = row;
+      }
+      J.entries = null; msg.textContent = 'Kept in your Journal.'; paint();
+    } catch(e) { msg.textContent = 'That didn’t save. Try again in a moment.'; }
+    save.disabled = false;
+  };
+}
 function buildWeek(){
   var cw = currentWeek(), box = $('wk');
   if (!cw) { box.style.display = 'none'; return; }
   box.style.display = 'block';
-  var grid = $('wk-grid'), mark = $('wk-mark'), go = $('wk-go');
+  var grid = $('wk-grid'), mark = $('wk-mark');
   mark.style.display = 'none';
   if (cw.pre || cw.first) {
     $('wk-no').textContent = cw.pre ? 'Coming up · The first days' : 'The first days · Before week one';
@@ -1576,8 +1598,7 @@ function buildWeek(){
     $('wk-title').textContent = 'New Year’s Weekend';
     $('wk-int').textContent = 'This year can begin softly.';
     grid.style.display = 'none';
-    go.textContent = 'My intention for the year ahead →';
-    go.onclick = function(){ journalNew({kind:'reflection', prompt:'A few words for the year ahead'}); };
+    weekIntention('A few words for the year ahead · 2027', 'A few words for the year ahead…', todayKey());
     return;
   }
   var w = cw.w;
@@ -1590,8 +1611,7 @@ function buildWeek(){
   $('wk-notice').textContent = w[2];
   $('wk-table').textContent = w[3] + (w[4] ? '. ' + w[4] : '');
   grid.style.display = '';
-  go.textContent = 'My intention for this week →';
-  go.onclick = function(){ journalNew({kind:'reflection', prompt:'My intention for this week is… (' + w[0] + ')'}); };
+  weekIntention('My intention for this week · Week ' + weekWord(cw.n) + ': ' + w[0], 'My intention for this week is…', todayKey(cw.a));
 }
 
 /* ════════════════════════════════════════════════════════════
@@ -1713,6 +1733,12 @@ function mixDark(hex, t){
   var m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return '#56697a';
   var n = parseInt(m[1], 16), c = [n >> 16, (n >> 8) & 255, n & 255], d = [47, 50, 46];
   return '#' + c.map(function(v, i){ return ('0' + Math.round(v + (d[i] - v) * t).toString(16)).slice(-2); }).join('');
+}
+function lum(hex){ var n = parseInt(hex.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255].map(function(v){ v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }).reduce(function(a, v, i){ return a + v * [.2126, .7152, .0722][i]; }, 0); }
+/* the month's colour behind the greeting: white words on deeper colours, dark words on the light, sunny ones */
+function heroShade(hex){
+  for (var t = 0.12; t <= 0.36; t += 0.04) { var c = mixDark(hex, t); if (1.05 / (lum(c) + .05) >= 4.6) return {bg: c, fg: '#ffffff'}; }
+  return {bg: hex, fg: '#2f322e'};
 }
 function friendlyError(e){
   var m = (e && (e.message || e.error_description)) || '';
@@ -1838,6 +1864,8 @@ async function loadContent(){
   document.documentElement.style.setProperty('--accent-light', S.M.accentLight);
   document.documentElement.style.setProperty('--accent-ink', mixDark(S.M.accent, 0.42));
   document.documentElement.style.setProperty('--accent-deep', mixDark(S.M.accent, 0.3));
+  var hs = heroShade(S.M.accent), rs = document.documentElement.style;
+  rs.setProperty('--hero-bg', hs.bg); rs.setProperty('--hero-fg', hs.fg);
 }
 
 /* ── ONBOARDING / EDIT DETAILS ── */
@@ -1901,10 +1929,7 @@ function renderAll(){
   buildHome(first); buildPractice(); buildRootRise(); buildRhythm(); buildExplore(); buildLbd(); buildCreate(); buildCircleHeader(); buildSessions(); renderDesign(); buildLibrary();
 }
 /* No counting. Dates are kept privately for remembering, never shown as a tally. */
-function renderVisits(){
-  var today = (S.visits || []).filter(function(v){ return v.day === todayKey(); })[0];
-  if (today && today.mood) showCheckin(today.mood);
-}
+function renderVisits(){ /* the daily check-in was retired in v12; past moods stay in the Journal */ }
 
 /* ── FIVE WORLDS (welcome, once; again from You) ── */
 function openWorlds(){ $('worlds-screen').classList.add('open'); store('ff_worlds_seen', '1'); }
