@@ -405,7 +405,7 @@ button{font-family:'Poppins',sans-serif;}
 /* HOME */
 .h-hero{position:relative;overflow:hidden;background:var(--hero-bg);color:var(--hero-fg);padding:24px 24px 28px;}
 .h-hero>*{position:relative;}
-.h-day{font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--hero-fg);opacity:.86;}
+.h-day{font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--hero-fg);text-shadow:0 1px 2px rgba(0,0,0,.08);}
 .h-month{margin-top:26px;font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--hero-fg);}
 .h-rule{width:44px;height:1.5px;background:var(--hero-fg);opacity:.8;margin-top:16px;}
 .h-name{margin:8px 0 0;font-family:'Abril Fatface',serif;font-weight:400;font-size:36px;line-height:1.08;}
@@ -1737,8 +1737,9 @@ function mixDark(hex, t){
 function lum(hex){ var n = parseInt(hex.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255].map(function(v){ v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }).reduce(function(a, v, i){ return a + v * [.2126, .7152, .0722][i]; }, 0); }
 /* the month's colour behind the greeting: white words on deeper colours, dark words on the light, sunny ones */
 function heroShade(hex){
-  for (var t = 0.12; t <= 0.36; t += 0.04) { var c = mixDark(hex, t); if (1.05 / (lum(c) + .05) >= 4.6) return {bg: c, fg: '#ffffff'}; }
-  return {bg: hex, fg: '#2f322e'};
+  /* always white words; the colour is deepened only a touch, so each month still looks like itself */
+  for (var t = 0.08; t <= 0.2; t += 0.04) { var c = mixDark(hex, t); if (1.05 / (lum(c) + .05) >= 4.6) return {bg: c, fg: '#ffffff'}; }
+  return {bg: mixDark(hex, 0.2), fg: '#ffffff'};
 }
 function friendlyError(e){
   var m = (e && (e.message || e.error_description)) || '';
@@ -1795,7 +1796,7 @@ function recsFor(key, kind){ return S.recs.filter(function(r){ return r.month_ke
    ════════════════════════════════════════════════════════════ */
 window.addEventListener('load', boot);
 /* After an update, phones that kept the old copy load the new one on their next open. */
-var APP_VERSION = '12.2';
+var APP_VERSION = '12.3';
 function checkForUpdate(){
   try {
     fetch(location.pathname + '?fresh=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : ''; }).then(function(t){
